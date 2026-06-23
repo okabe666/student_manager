@@ -1,0 +1,25 @@
+# Dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+backend/target/
+
+# Runtime logs
+*.log
+backend/*.log
+backend/*.err.log
+
+# Local configuration
+backend/src/main/resources/application-local.yml
+.env
+.env.*
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Packaged handoff files
+release/
